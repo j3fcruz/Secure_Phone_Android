@@ -1,0 +1,199 @@
+﻿--------- beginning of main
+11-16 09:44:22.689  1678  2428 D MiuiTcpSocketTracker: skip mismatch tcpInfo:TcpInfo{lost=0, retransmit=0, sent=20}
+11-16 09:44:22.693  2954  3431 D RecentsModel: onTaskStackChangedBackground    MSG_TASK_STACK_CHANGE
+11-16 09:44:22.693  2954  3431 D RecentsModel: preloadRecents
+11-16 09:44:22.693  2954  3431 W RecentsModel: getRunningTask
+11-16 09:44:22.694  2954  3431 W RecentsModel: getRunningTask   taskInfo=TaskInfo{userId=0 taskId=279 displayId=0 isRunning=true baseIntent=Intent { act=android.settings.APPLICATION_DEVELOPMENT_SETTINGS flg=0x10008000 pkg=com.android.settings cmp=com.android.settings/.Settings$DevelopmentSettingsDashboardActivity } baseActivity=ComponentInfo{com.android.settings/com.android.settings.Settings$DevelopmentSettingsDashboardActivity} topActivity=ComponentInfo{com.android.settings/com.android.settings.SubSettings} origActivity=null realActivity=ComponentInfo{com.android.settings/com.android.settings.Settings$DevelopmentSettingsDashboardActivity} numActivities=2 lastActiveTime=68143536 supportsSplitScreenMultiWindow=true supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=200 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@ae47750} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=0 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{7815d49 com.android.settings.SubSettings} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isSleeping=false topActivityInSizeCompat=false topActivityInMiuiSizeCompat=false topActivityEligibleForLetterboxEducation= false locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden mIsCastMode=false}
+11-16 09:44:22.694  2954  3431 W RecentsModel: getTaskInfoIgnoreHomeAndFreeform   taskInfo=ComponentInfo{com.android.settings/com.android.settings.Settings$DevelopmentSettingsDashboardActivity}
+11-16 09:44:22.695  2954  3431 E ActivityManagerWrapper: get all recent tasks force including 279
+11-16 09:44:22.697  2954  3431 E ActivityManagerWrapper: getRecentTasks: size=4
+11-16 09:44:22.697  2954  3431 E ActivityManagerWrapper: getRecentTasks: mainTaskId=279   userId=0   baseIntent=Intent { act=android.settings.APPLICATION_DEVELOPMENT_SETTINGS flag=268468224 cmp=ComponentInfo{com.android.settings/com.android.settings.Settings$DevelopmentSettingsDashboardActivity} }
+11-16 09:44:22.697  2954  3431 E ActivityManagerWrapper: getRecentTasks: mainTaskId=274   userId=0   baseIntent=Intent { act=android.intent.action.MAIN flag=287309824 cmp=ComponentInfo{com.android.settings/com.android.settings.MainSettings} }
+11-16 09:44:22.697  2954  3431 E ActivityManagerWrapper: getRecentTasks: mainTaskId=272   userId=0   baseIntent=Intent { act=android.intent.action.MAIN flag=287309824 cmp=ComponentInfo{com.openai.chatgpt/com.openai.chatgpt.MainActivity} }
+11-16 09:44:22.697  2954  3431 E ActivityManagerWrapper: getRecentTasks: mainTaskId=266   userId=0   baseIntent=Intent { act=android.intent.action.MAIN flag=287309824 cmp=ComponentInfo{com.mi.android.globalFileexplorer/com.android.fileexplorer.FileExplorerTabActivity} }
+11-16 09:44:22.701  2954  3431 D RecentsModel: onTaskStackChangedBackground    MSG_TASK_STACK_CHANGE
+11-16 09:44:22.701  2954  3431 D RecentsModel: preloadRecents
+11-16 09:44:22.701  2954  3431 W RecentsModel: getRunningTask
+11-16 09:44:22.703  2954  3431 W RecentsModel: getRunningTask   taskInfo=TaskInfo{userId=0 taskId=279 displayId=0 isRunning=true baseIntent=Intent { act=android.settings.APPLICATION_DEVELOPMENT_SETTINGS flg=0x10008000 pkg=com.android.settings cmp=com.android.settings/.Settings$DevelopmentSettingsDashboardActivity } baseActivity=ComponentInfo{com.android.settings/com.android.settings.Settings$DevelopmentSettingsDashboardActivity} topActivity=ComponentInfo{com.android.settings/com.android.settings.SubSettings} origActivity=null realActivity=ComponentInfo{com.android.settings/com.android.settings.Settings$DevelopmentSettingsDashboardActivity} numActivities=2 lastActiveTime=68143544 supportsSplitScreenMultiWindow=true supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=200 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@bf7264e} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=0 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{43b436f com.android.settings.SubSettings} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isSleeping=false topActivityInSizeCompat=false topActivityInMiuiSizeCompat=false topActivityEligibleForLetterboxEducation= false locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden mIsCastMode=false}
+11-16 09:44:22.703  2954  3431 W RecentsModel: getTaskInfoIgnoreHomeAndFreeform   taskInfo=ComponentInfo{com.android.settings/com.android.settings.Settings$DevelopmentSettingsDashboardActivity}
+11-16 09:44:22.703  2954  3431 E ActivityManagerWrapper: get all recent tasks force including 279
+11-16 09:44:22.705  2954  3431 E ActivityManagerWrapper: getRecentTasks: size=4
+11-16 09:44:22.705  2954  3431 E ActivityManagerWrapper: getRecentTasks: mainTaskId=279   userId=0   baseIntent=Intent { act=android.settings.APPLICATION_DEVELOPMENT_SETTINGS flag=268468224 cmp=ComponentInfo{com.android.settings/com.android.settings.Settings$DevelopmentSettingsDashboardActivity} }
+11-16 09:44:22.705  2954  3431 E ActivityManagerWrapper: getRecentTasks: mainTaskId=274   userId=0   baseIntent=Intent { act=android.intent.action.MAIN flag=287309824 cmp=ComponentInfo{com.android.settings/com.android.settings.MainSettings} }
+11-16 09:44:22.705  2954  3431 E ActivityManagerWrapper: getRecentTasks: mainTaskId=272   userId=0   baseIntent=Intent { act=android.intent.action.MAIN flag=287309824 cmp=ComponentInfo{com.openai.chatgpt/com.openai.chatgpt.MainActivity} }
+11-16 09:44:22.705  2954  3431 E ActivityManagerWrapper: getRecentTasks: mainTaskId=266   userId=0   baseIntent=Intent { act=android.intent.action.MAIN flag=287309824 cmp=ComponentInfo{com.mi.android.globalFileexplorer/com.android.fileexplorer.FileExplorerTabActivity} }
+11-16 09:44:22.724 17975 18032 E FirebaseInstanceId: Topic sync or token retrieval failed on hard failure exceptions: FIS_AUTH_ERROR. Won't retry the operation.
+11-16 09:44:22.727  9717  9717 I adbd    : adbd service requested 'shell,v2,raw:monkey -p com.patronhubdevs.securephone -c android.intent.category.LAUNCHER 1'
+11-16 09:44:22.837 18104 18104 W libc    : Access denied finding property "ro.vendor.audio.zoom.support"
+11-16 09:44:22.837 18104 18104 W libc    : Access denied finding property "ro.vendor.audio.zoom.support"
+11-16 09:44:22.839 18104 18104 W libc    : Access denied finding property "ro.vendor.audio.zoom.support"
+11-16 09:44:22.840 18104 18104 W libc    : Access denied finding property "ro.vendor.audio.zoom.support"
+11-16 09:44:22.840 18104 18104 W libc    : Access denied finding property "ro.vendor.audio.zoom.support"
+11-16 09:44:22.842 18104 18104 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-16 09:44:22.847 18104 18104 I AndroidRuntime: Using default boot image
+11-16 09:44:22.847 18104 18104 I AndroidRuntime: Leaving lock profiling enabled
+11-16 09:44:22.851 18104 18104 I app_process: Core platform API enforcement disabled by runtime option
+11-16 09:44:22.852 18104 18104 I app_process: Using generational CollectorTypeCC GC.
+11-16 09:44:22.923 18104 18104 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:liblistenjni.qti.so:liblistensoundmodel2.qti.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+11-16 09:44:22.936 18104 18104 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+11-16 09:44:22.936 18104 18104 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+11-16 09:44:22.936 18104 18104 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt70l.dat
+11-16 09:44:22.937 18104 18104 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+11-16 09:44:22.938 18104 18104 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+11-16 09:44:22.939 18104 18104 I app_process: Priority-to-niceness mapping: 19, 16, 13, 10, 0, -2, -4, -5, -6, -8
+11-16 09:44:22.946 18104 18104 E app_process: register_android_view_SurfaceRuntimeShader  
+11-16 09:44:22.946 18104 18104 E app_process: register_android_view_SurfaceRuntimeShader  0
+11-16 09:44:22.962 18104 18104 I ANDR-PERF-ACT-TRIG: Activity trigger library initialized successfully
+11-16 09:44:22.971 15283 15283 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.telemetry.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+11-16 09:44:22.975 18104 18104 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+11-16 09:44:22.975 18104 18104 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+11-16 09:44:22.976 18104 18104 W Monkey  : args: [-p, com.patronhubdevs.securephone, -c, android.intent.category.LAUNCHER, 1]
+11-16 09:44:22.976 18104 18104 W Monkey  :  arg: "-p"
+11-16 09:44:22.976 18104 18104 W Monkey  :  arg: "com.patronhubdevs.securephone"
+11-16 09:44:22.976 18104 18104 W Monkey  :  arg: "-c"
+11-16 09:44:22.976 18104 18104 W Monkey  :  arg: "android.intent.category.LAUNCHER"
+11-16 09:44:22.976 18104 18104 W Monkey  :  arg: "1"
+11-16 09:44:22.976 18104 18104 W Monkey  : data="com.patronhubdevs.securephone"
+11-16 09:44:22.977 18104 18104 W Monkey  : data="android.intent.category.LAUNCHER"
+--------- beginning of system
+11-16 09:44:22.992  1678  5469 D ATMSImpl: setActivityController callingUid:2000 control=true
+11-16 09:44:22.993  1678  2023 W BroadcastQueue: Skipping deliver [background] BroadcastRecord{447011d u-1 android.net.conn.CONNECTIVITY_CHANGE} to ReceiverList{e007f92 18104 (unknown name)/2000/u-1 remote:4436bc7}: process gone or crashing
+11-16 09:44:23.003 18104 18104 I Monkey  : ** No activities found to run, monkey aborted.
+11-16 09:44:23.003 18104 18104 I app_process: System.exit called, status: -4
+11-16 09:44:23.003 18104 18104 I AndroidRuntime: VM exiting with result code -4.
+11-16 09:44:23.012  1678  1678 W AccessibilityManagerService:  wait for adding window timeout: 1137
+11-16 09:44:23.021 26903 26903 I DockWindowManager: showSidebar: isSidebarAdded: true DockWindowManager = e8.n@d5857d4
+11-16 09:44:23.021 26903 26903 I DockWindowManager: hideOrShowSidebarWithAnimation: isShow = true caller = showSidebar
+11-16 09:44:23.035  1678  1678 W AccessibilityManagerService:  wait for adding window timeout: 1137
+11-16 09:44:23.140   956  3891 E ANDR-PERF-LM: VmRssMeter:: start() 453: Could not find pid, can not collect vmrss data
+11-16 09:44:23.140   956  3892 E ANDR-PERF-LM: VmRssMeter:: start() 453: Could not find pid, can not collect vmrss data
+11-16 09:44:23.140   956  3892 E ANDR-PERF-LM: AdaptiveLaunch: writeToDataBase() 64: Meter aborted or could not get meter data for this run
+11-16 09:44:23.400 26903 26903 I DockWindowManager: showSidebar: isSidebarAdded: true DockWindowManager = e8.n@d5857d4
+11-16 09:44:23.400 26903 26903 I DockWindowManager: hideOrShowSidebarWithAnimation: isShow = true caller = showSidebar
+11-16 09:44:24.196  1678  5469 D CompatibilityInfo: mCompatibilityFlags - 0
+11-16 09:44:24.196  1678  5469 D CompatibilityInfo: applicationDensity - 440
+11-16 09:44:24.196  1678  5469 D CompatibilityInfo: applicationScale - 1.0
+11-16 09:44:24.202 17885 17920 I busw    : running action ProcessPendingMessagesAction
+11-16 09:44:24.203 17885 17885 I dvvk    : ActionExecutorImpl: ACTION_EXECUTE_QUEUED_ProcessPendingMessagesAction
+11-16 09:44:24.203 17885 17920 I dxlp    : isDefaultSmsApp: true [CONTEXT class_name="PhoneConfiguration" ]
+11-16 09:44:24.204 17885 17885 I dvvk    : ActionExecutorImpl: ACTION_EXECUTE_QUEUED_ProcessPendingMessagesAction
+11-16 09:44:24.212 17885 17920 I buah    : PendingMessagesProcessor process from ProcessPendingMessagesAction due to scheduled processing  with delay 0s with queues smsMessagesToSend:0 mmsMessagesToSend:0 rcsMessagesToSend:0 rcsFTMessagesToSend:0 messagesToDownload:0
+11-16 09:44:24.213 17885 17920 I busw    : finished running action ProcessPendingMessagesAction in 11 ms
+11-16 09:44:24.225 17885 17920 I busw    : running action ProcessPendingMessagesAction
+11-16 09:44:24.225 17885 17920 I dxlp    : isDefaultSmsApp: true [CONTEXT class_name="PhoneConfiguration" ]
+11-16 09:44:24.231 17885 17920 I buah    : PendingMessagesProcessor process from ProcessPendingMessagesAction due to scheduled processing  with delay 0s with queues smsMessagesToSend:0 mmsMessagesToSend:0 rcsMessagesToSend:0 rcsFTMessagesToSend:0 messagesToDownload:0
+11-16 09:44:24.235 17885 17920 I busw    : finished running action ProcessPendingMessagesAction in 9 ms
+11-16 09:44:24.533 17846 17866 V ClearcutMetricXmitter: Transmission is done.
+11-16 09:44:24.547 17846 17866 V ClearcutMetricXmitter: Transmission is done.
+11-16 09:44:24.780 17885 17961 V ClearcutMetricXmitter: Transmission is done.
+11-16 09:44:24.801 17885 17961 V ClearcutMetricXmitter: Transmission is done.
+11-16 09:44:25.141  4514  6824 D BatchLogger: ip; signal sleep 2500 ms, cur: 4262 / track: 4262
+11-16 09:44:25.402  1678  2641 I SmartPower.com.miui.guardprovider/10150(21174): background->idle(3001ms) R(content provider start ContentProviderRecord{3dd05c3 u0 com.miui.guardprovider/.GuardProvider}) adj=250.
+11-16 09:44:25.407  1052  1757 W SmoMo   : DisplayExtnImpl::SetActiveConfig: HWC Display 0 is not registered!
+11-16 09:44:25.407   956   956 E ANDR-PERF-HINTEXT: Offload new thread from FpsUpdatePreAction
+11-16 09:44:25.420   950   950 I SDM     : HWDeviceDRM::UpdateMixerAttributes: Mixer WxH 1080x2400-0 for Peripheral
+11-16 09:44:25.420   950   950 I SDM     : HWCDisplay::SubmitDisplayConfig: Active configuration changed to: 1
+11-16 09:44:25.448  1052  1052 D SurfaceFlinger: SurfaceFlingerFunctionTimer noticeTimerFps displayid:-239326591, fps: 60
+11-16 09:44:25.703  1678  2428 D MiuiTcpSocketTracker: skip mismatch tcpInfo:TcpInfo{lost=0, retransmit=0, sent=20}
+11-16 09:44:26.749  1678  4585 W BroadcastQueue: Permission Denial: receiving Intent { act=android.intent.action.SERVICE_STATE flg=0x1000010 (has extras) } to com.google.android.cellbroadcastreceiver/com.android.cellbroadcastreceiver.CellBroadcastReceiver requires android.permission.READ_PHONE_STATE due to sender android (uid 1001)
+11-16 09:44:26.751  1678  4585 I ActivityManager: Killing 17388:com.google.android.cellbroadcastreceiver/u0a261 (adj 995): empty #9
+11-16 09:44:26.754  1678  2032 I libprocessgroup: Successfully killed process cgroup uid 10261 pid 17388 in 0ms
+11-16 09:44:26.756  1678  2427 I MiuiNetworkPolicy: updateUidState uid = 10320, uidState = 19
+11-16 09:44:26.756  1678  4585 W ProcessStats: Tracking association SourceState{b3dd8b4 system/1000 BTopFgs #179507} whose proc state 2 is better than process ProcessState{cd5706c com.celzero.bravedns/10313 pkg=com.celzero.bravedns} proc state 3 (185 skipped)
+11-16 09:44:26.759  1678  2023 W ActivityManager: ProcessRecord{9f3d3e7 17388:com.google.android.cellbroadcastreceiver/u0a261} is attached to a previous process
+11-16 09:44:26.760  1678  2023 W ActivityManager: Existing proc ProcessRecord{9f3d3e7 17388:com.google.android.cellbroadcastreceiver/u0a261} was killed 5ms ago when adding ProcessRecord{9c68fb6 0:com.google.android.cellbroadcastreceiver/u0a261}
+11-16 09:44:26.760  6003 14806 D UidObserver: onUidGone entry uid = 10261
+11-16 09:44:26.760  1678  2023 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 10261; state: DISABLED
+11-16 09:44:26.760  1678  2023 D CompatibilityChangeReporter: Compat change id reported: 177438394; UID 10261; state: DISABLED
+11-16 09:44:26.760  1678  2023 D CompatibilityChangeReporter: Compat change id reported: 135772972; UID 10261; state: DISABLED
+11-16 09:44:26.760  1678  2023 D CompatibilityChangeReporter: Compat change id reported: 135754954; UID 10261; state: ENABLED
+11-16 09:44:26.761  1678  2427 I MiuiNetworkPolicy: removeUidState uid = 10261
+11-16 09:44:26.769   773   773 I Zygote  : Process 17388 exited due to signal 9 (Killed)
+11-16 09:44:26.769  1678  2584 E ProcessManager: error write exception log
+11-16 09:44:26.770  1678  2024 D CompatibilityChangeReporter: Compat change id reported: 143937733; UID 10261; state: ENABLED
+11-16 09:44:26.770  4586  6802 D ProcessObserverV10: onProcessDied:pid = 17388,died-uid=10261
+11-16 09:44:26.771  1678  2032 I libprocessgroup: Successfully killed process cgroup uid 10261 pid 17388 in 0ms
+11-16 09:44:26.772  1678  2427 I MiuiNetworkPolicy: updateUidState uid = 10261, uidState = 19
+11-16 09:44:26.776   773   773 D Zygote  : Forked child process 18120
+11-16 09:44:26.777  1678  2024 D Boost   : hostingType=broadcast, hostingName={com.google.android.cellbroadcastreceiver/com.android.cellbroadcastreceiver.CellBroadcastReceiver}, callerPackage=android, isSystem=true, isBoostNeeded=false.
+11-16 09:44:26.777  1678  2024 I ActivityManager: Start proc 18120:com.google.android.cellbroadcastreceiver/u0a261 for broadcast {com.google.android.cellbroadcastreceiver/com.android.cellbroadcastreceiver.CellBroadcastReceiver} caller=android
+11-16 09:44:26.783 18120 18120 E Zygote  : process_name_ptr:18120 com.google.android.cellbroadcastreceiver
+11-16 09:44:26.788 18120 18120 I oadcastreceiver: Using generational CollectorTypeCC GC.
+11-16 09:44:26.793 18120 18120 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+11-16 09:44:26.796 18120 18120 W System.err: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+11-16 09:44:26.796 18120 18120 W System.err: 	at libcore.io.Linux.open(Native Method)
+11-16 09:44:26.796 18120 18120 W System.err: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:412)
+11-16 09:44:26.796 18120 18120 W System.err: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:276)
+11-16 09:44:26.796 18120 18120 W System.err: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:412)
+11-16 09:44:26.796 18120 18120 W System.err: 	at android.app.ActivityThread$AndroidOs.open(ActivityThread.java:8381)
+11-16 09:44:26.796 18120 18120 W System.err: 	at android.system.Os.open(Os.java:511)
+11-16 09:44:26.796 18120 18120 W System.err: 	at android.os.perfdebug.PerfDebugMonitorImpl.monitorVersionControl(PerfDebugMonitorImpl.java:206)
+11-16 09:44:26.796 18120 18120 W System.err: 	at android.os.perfdebug.PerfDebugMonitorImpl.prepareMonitor(PerfDebugMonitorImpl.java:187)
+11-16 09:44:26.796 18120 18120 W System.err: 	at android.app.ActivityThread.main(ActivityThread.java:8468)
+11-16 09:44:26.796 18120 18120 W System.err: 	at java.lang.reflect.Method.invoke(Native Method)
+11-16 09:44:26.796 18120 18120 W System.err: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:561)
+11-16 09:44:26.796 18120 18120 W System.err: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:954)
+11-16 09:44:26.797 18120 18120 I MessageMonitor: Load libmiui_runtime
+11-16 09:44:26.800  1678  5471 D SymlinkUtils: attachApplication file op go pass: 1 ms
+11-16 09:44:26.800  1678  5471 I SmartPower.com.google.android.cellbroadcastreceiver/10261(18120): died->background(47ms) R(process start ) adj=-10000.
+11-16 09:44:26.801  1678  5471 D CompatibilityInfo: mCompatibilityFlags - 0
+11-16 09:44:26.801  1678  5471 D CompatibilityInfo: applicationDensity - 440
+11-16 09:44:26.801  1678  5471 D CompatibilityInfo: applicationScale - 1.0
+11-16 09:44:26.803  1678  2427 I MiuiNetworkPolicy: updateUidState uid = 10261, uidState = 11
+11-16 09:44:26.803  1678  5471 D CompatibilityInfo: mCompatibilityFlags - 0
+11-16 09:44:26.803  1678  5471 D CompatibilityInfo: applicationDensity - 440
+11-16 09:44:26.804  1678  5471 D CompatibilityInfo: applicationScale - 1.0
+11-16 09:44:26.805 18120 18120 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10261; state: ENABLED
+11-16 09:44:26.813 18120 18120 D nativeloader: Configuring clns-shared-4 for other apk /apex/com.android.cellbroadcast/priv-app/GoogleCellBroadcastApp@373040140/GoogleCellBroadcastApp.apk. target_sdk_version=37, uses_libraries=, library_path=/apex/com.android.cellbroadcast/priv-app/GoogleCellBroadcastApp@373040140/lib/arm64:/system/lib64:/system_ext/lib64, permitted_path=/data:/mnt/expand:/data/user_de/0/com.google.android.cellbroadcastreceiver:/apex/com.android.cellbroadcast/priv-app/GoogleCellBroadcastApp@373040140:/system/lib64:/system_ext/lib64
+11-16 09:44:26.815 18120 18120 D nativeloader: InitApexLibraries:
+11-16 09:44:26.815 18120 18120 D nativeloader:   com_android_adservices: libhpke_jni.so:libtflite_support_classifiers_native.so
+11-16 09:44:26.815 18120 18120 D nativeloader:   com_android_appsearch: libappsearchservice.so:libicing_anywhere.so
+11-16 09:44:26.815 18120 18120 D nativeloader:   com_android_art: libartservice.so
+11-16 09:44:26.815 18120 18120 D nativeloader:   com_android_conscrypt: libjavacrypto.so
+11-16 09:44:26.815 18120 18120 D nativeloader:   com_android_mediaprovider: libpdfclient.so
+11-16 09:44:26.815 18120 18120 D nativeloader:   com_android_ondevicepersonalization: libfcp_cpp_dep_jni.so:libfcp_hpke_jni.so
+11-16 09:44:26.815 18120 18120 D nativeloader:   com_android_os_statsd: libstats_jni.so
+11-16 09:44:26.815 18120 18120 D nativeloader:   com_android_tethering: libandroid_net_connectivity_com_android_net_module_util_jni.so:libandroid_net_connectivity_com_android_net_module_util_jni_CommonConnectivityJni.so:libcrypto_httpengine.so:libframework-connectivity-jni.so:libframework-connectivity-tiramisu-jni.so:libhttpengine.so:libservice-connectivity.so:libservice-thread-jni.so
+11-16 09:44:26.826 18120 18120 D nativeloader: Load libframework-connectivity-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity.jar: ok
+11-16 09:44:26.827 18120 18120 I Perf    : Connecting to perf service.
+11-16 09:44:26.829 18120 18120 V GraphicsEnvironment: ANGLE Developer option for 'com.google.android.cellbroadcastreceiver' set to: 'default'
+11-16 09:44:26.829 18120 18120 V GraphicsEnvironment: ANGLE GameManagerService for com.google.android.cellbroadcastreceiver: false
+11-16 09:44:26.831 18120 18120 I ForceDarkHelperStubImpl: initialize for com.google.android.cellbroadcastreceiver , ForceDarkOrigin
+11-16 09:44:26.832 18120 18120 D nativeloader: Load libforcedarkimpl.so using system ns (caller=/system_ext/framework/miui-framework.jar): ok
+11-16 09:44:26.832 18120 18120 D oadcastreceiver: JNI_OnLoad success
+11-16 09:44:26.832 18120 18120 I MiuiForceDarkConfig: setConfig density:2.750000, mainRule:0, secondaryRule:0, tertiaryRule:0
+11-16 09:44:26.833 18120 18120 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+11-16 09:44:26.833 18120 18120 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+11-16 09:44:26.840 18120 18120 D CellBroadcastReceiver: onReceive Intent { act=android.intent.action.SERVICE_STATE flg=0x1000010 cmp=com.google.android.cellbroadcastreceiver/com.android.cellbroadcastreceiver.CellBroadcastReceiver (has extras) }
+11-16 09:44:26.845 18120 18120 D CellBroadcastReceiver: onServiceStateChanged, ss: 0 subId: 1
+11-16 09:44:26.845 18120 18120 D CellBroadcastReceiver: Skip onServiceStateChanged for non-default subId: 1
+11-16 09:44:26.846  1678  5471 W BroadcastQueue: Permission Denial: receiving Intent { act=android.intent.action.SERVICE_STATE flg=0x1000010 (has extras) } to com.google.android.cellbroadcastreceiver/com.android.cellbroadcastreceiver.CellBroadcastReceiver requires android.permission.READ_PHONE_STATE due to sender android (uid 1001)
+11-16 09:44:26.847  1678  5471 I ActivityManager: Killing 17553:com.google.android.apps.turbo/u0a190 (adj 975): empty #9
+11-16 09:44:26.849  1678  2427 I MiuiNetworkPolicy: updateUidState uid = 10261, uidState = 19
+11-16 09:44:26.851  1678  2427 I MiuiNetworkPolicy: updateUidState uid = 10261, uidState = 11
+11-16 09:44:26.851  1678  2023 D CompatibilityInfo: mCompatibilityFlags - 0
+11-16 09:44:26.851  1678  2023 D CompatibilityInfo: applicationDensity - 440
+11-16 09:44:26.851  1678  2023 D CompatibilityInfo: applicationScale - 1.0
+11-16 09:44:26.852 18120 18120 D CellBroadcastReceiver: onReceive Intent { act=android.intent.action.SERVICE_STATE flg=0x1000010 cmp=com.google.android.cellbroadcastreceiver/com.android.cellbroadcastreceiver.CellBroadcastReceiver (has extras) }
+11-16 09:44:26.852 18120 18120 D CellBroadcastReceiver: onServiceStateChanged, ss: 0 subId: 1
+11-16 09:44:26.852 18120 18120 D CellBroadcastReceiver: Skip onServiceStateChanged for non-default subId: 1
+11-16 09:44:26.853  1678  2032 I libprocessgroup: Successfully killed process cgroup uid 10190 pid 17553 in 5ms
+11-16 09:44:26.855  1678  2427 I MiuiNetworkPolicy: updateUidState uid = 10320, uidState = 11
+11-16 09:44:26.855  1678  5471 D CompatibilityInfo: mCompatibilityFlags - 0
+11-16 09:44:26.855  1678  2427 I MiuiNetworkPolicy: updateUidState uid = 10261, uidState = 19
+11-16 09:44:26.855  1678  5471 D CompatibilityInfo: applicationDensity - 440
+11-16 09:44:26.855  1678  5471 D CompatibilityInfo: applicationScale - 1.0
+11-16 09:44:26.860  1678  2584 E ProcessManager: error write exception log
+11-16 09:44:26.861  4586  6802 D ProcessObserverV10: onProcessDied:pid = 17553,died-uid=10190
+11-16 09:44:26.861  1678  2427 I MiuiNetworkPolicy: removeUidState uid = 10190
+11-16 09:44:26.862   773   773 I Zygote  : Process 17553 exited due to signal 9 (Killed)
+11-16 09:44:26.862  6003 14806 D UidObserver: onUidGone entry uid = 10190
+11-16 09:44:27.512 17975 18134 D ProfileInstaller: Skipping profile installation for com.miui.securitycenter
+11-16 09:44:27.642  4514  6824 D BatchLogger: ip; signal wait over, sz(b: 0, u: 2) / cur(4262), track(4262)
+11-16 09:44:27.897   772 15028 W resolv  : Validating DnsTlsServer {2a07:a8c0::/446f28.dns.nextdns.io}-netId(118)-configId(0) with mark 0xf0076
+11-16 09:44:28.101   597 17936 I keystore2: keystore2::watchdog: Watchdog thread idle -> terminating. Have a great day.
+11-16 09:44:28.143  4514  6824 D BatchLogger: ip; txswap (4263) b: 0, u: 2, lsn -> 4263, reason: signal-timeout
+11-16 09:44:28.252  1678  2446 I serviceDiscovery: [MdnsSocketProvider] Stop monitoring sockets.
+11-16 09:44:28.253  1678  2446 I TetheringManager: unregisterTetheringEventCallback caller:android
+11-16 09:44:28.725  1678  2428 D MiuiTcpSocketTracker: skip mismatch tcpInfo:TcpInfo{lost=0, retransmit=0, sent=20}
+11-16 09:44:29.061  9717  9717 I adbd    : adbd service requested 'shell,v2:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-v' 'threadtime''
