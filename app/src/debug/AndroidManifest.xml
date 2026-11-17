@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <!-- DEBUG ONLY. Own process so it can still show when the main process dies at startup.
+             No launcher icon: it is only opened automatically by the crash handler (explicit intent from this app). -->
+        <activity
+            android:name="com.patronhubdevs.securephone.app.CrashReportActivity"
+            android:exported="false"
+            android:process=":crash"
+            android:label="Secure Phone crash report"
+            android:excludeFromRecents="true"
+            android:taskAffinity="com.patronhubdevs.securephone.crash"
+            android:theme="@android:style/Theme.DeviceDefault.NoActionBar" />
+    </application>
+</manifest>
