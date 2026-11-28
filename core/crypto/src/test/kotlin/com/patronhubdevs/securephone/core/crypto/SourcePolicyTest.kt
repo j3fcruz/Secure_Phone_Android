@@ -12,6 +12,9 @@ import java.io.File
 class SourcePolicyTest {
     private val root: File = File(System.getProperty("repo.root") ?: ".").canonicalFile
 
+    /** Path with '/' separators on every OS (Windows uses '\\'), so "/src/test/" checks work everywhere. */
+    private val File.unixPath: String get() = path.replace('\\', '/')
+
     private fun files(ext: String) = root.walkTopDown()
         .onEnter { it.name !in setOf("build", ".gradle", ".git", "node_modules", "tools") }
         .filter { it.isFile && it.extension == ext }.toList()
@@ -52,7 +55,7 @@ class SourcePolicyTest {
 
     @Test fun noSourceUsesNetworkApis() {
         val patterns = listOf("java.net.URL(", "HttpURLConnection", "java.net.Socket", "javax.net.ssl", "okhttp3", "WebView(", "InetAddress.getBy")
-        val hits = files("kt").filter { !it.path.contains("/src/test/") && !it.path.contains("/src/androidTest/") }.flatMap { f ->
+        val hits = files("kt").filter { !it.unixPath.contains("/src/test/") && !it.unixPath.contains("/src/androidTest/") }.flatMap { f ->
             f.readLines().filter { l -> patterns.any { l.contains(it) } && !l.trim().startsWith("//") && !l.trim().startsWith("*") }
                 .map { "${f.relativeTo(root)}: ${it.trim()}" }
         }
@@ -66,7 +69,7 @@ class SourcePolicyTest {
             Regex("(?<![A-Za-z0-9_])Log\\.[dviwe]\\("), Regex("android\\.util\\.Log"), Regex("(?<![A-Za-z0-9_.])println\\("),
             Regex("printStackTrace"), Regex("Timber\\."), Regex("System\\.(out|err)"),
         )
-        val hits = files("kt").filter { !it.path.contains("/src/test/") && !it.path.contains("/src/androidTest/") && it.name !in allowed }
+        val hits = files("kt").filter { !it.unixPath.contains("/src/test/") && !it.unixPath.contains("/src/androidTest/") && it.name !in allowed }
             .flatMap { f -> f.readLines().filter { l -> patterns.any { it.containsMatchIn(l) } && !l.trim().startsWith("//") && !l.trim().startsWith("*") }
                 .map { "${f.relativeTo(root)}: ${it.trim()}" } }
         assertTrue("Direct logging found (use SafeLog): $hits", hits.isEmpty())
@@ -74,7 +77,7 @@ class SourcePolicyTest {
 
     @Test fun safeLogCallSitesPassOnlyStaticStrings() {
         // A call like SafeLog.d(TAG, "x $number") interpolates data into a log. Forbid '$' in SafeLog messages.
-        val hits = files("kt").filter { !it.path.contains("/src/test/") && !it.path.contains("/src/androidTest/") }
+        val hits = files("kt").filter { !it.unixPath.contains("/src/test/") && !it.unixPath.contains("/src/androidTest/") }
             .flatMap { f -> f.readLines().filter { it.contains("SafeLog.") && Regex("SafeLog\\.[dwe]\\([^,]+,[^)]*\\$").containsMatchIn(it) }
                 .map { "${f.relativeTo(root)}: ${it.trim()}" } }
         assertTrue("Interpolated SafeLog message: $hits", hits.isEmpty())
@@ -82,7 +85,7 @@ class SourcePolicyTest {
 
     @Test fun noHardcodedKeyMaterialOrHomemadeCipherPrimitives() {
         val patterns = listOf("SecretKeySpec(\"", "\"AES/ECB", "\"DES", "\"RC4", "MessageDigest.getInstance(\"MD5\"", "MessageDigest.getInstance(\"SHA-1\"", "java.util.Random(", "kotlin.random.Random")
-        val hits = files("kt").filter { !it.path.contains("/src/test/") && !it.path.contains("/src/androidTest/") }
+        val hits = files("kt").filter { !it.unixPath.contains("/src/test/") && !it.unixPath.contains("/src/androidTest/") }
             .flatMap { f -> f.readLines().filter { l -> patterns.any { l.contains(it) } }.map { "${f.relativeTo(root)}: ${it.trim()}" } }
         assertTrue("Weak/hardcoded crypto: $hits", hits.isEmpty())
     }
@@ -94,19 +97,19 @@ class SourcePolicyTest {
     }
 
     @Test fun noDestructiveDatabaseMigrationFallback() {
-        val hits = files("kt").filter { !it.path.contains("/src/test/") && !it.path.contains("/src/androidTest/") }
+        val hits = files("kt").filter { !it.unixPath.contains("/src/test/") && !it.unixPath.contains("/src/androidTest/") }
             .filter { f -> f.readLines().any { it.contains("fallbackToDestructiveMigration") && !it.trim().startsWith("//") && !it.trim().startsWith("*") } }
         assertTrue("fallbackToDestructiveMigration would silently delete user data: $hits", hits.isEmpty())
     }
 
     @Test fun softwareKeyProviderIsNeverWiredIntoProductionCode() {
-        val hits = files("kt").filter { !it.path.contains("/src/test/") && !it.path.contains("/src/androidTest/") && it.name != "InMemoryKeyMaterialProvider.kt" }
+        val hits = files("kt").filter { !it.unixPath.contains("/src/test/") && !it.unixPath.contains("/src/androidTest/") && it.name != "InMemoryKeyMaterialProvider.kt" }
             .filter { f -> f.readLines().any { it.contains("InMemoryKeyMaterialProvider") && !it.trim().startsWith("//") && !it.trim().startsWith("*") } }
         assertTrue("InMemoryKeyMaterialProvider referenced from production code: $hits", hits.isEmpty())
     }
 
     @Test fun noPlainSharedPreferencesHoldPinsOrKeys() {
-        val hits = files("kt").filter { !it.path.contains("/src/test/") && !it.path.contains("/src/androidTest/") }
+        val hits = files("kt").filter { !it.unixPath.contains("/src/test/") && !it.unixPath.contains("/src/androidTest/") }
             .filter { f -> f.readLines().any { l -> l.contains("putString(") && Regex("(?i)pin|password|secret|key\\b").containsMatchIn(l.substringAfter("putString(").substringBefore(",")) } }
         assertTrue("Possible secret stored in SharedPreferences: $hits", hits.isEmpty())
     }
@@ -117,13 +120,13 @@ class SourcePolicyTest {
      * compiles fine and then crashes at process start with ClassNotFoundException (this exact bug shipped once).
      */
     @Test fun everyManifestComponentResolvesToARealClass() {
-        val manifests = files("xml").filter { it.name == "AndroidManifest.xml" && it.path.contains("/src/") }
+        val manifests = files("xml").filter { it.name == "AndroidManifest.xml" && it.unixPath.contains("/src/") }
         assertTrue("no manifests found", manifests.isNotEmpty())
         val tag = Regex("<(application|activity|service|receiver|provider)\\b[^>]*?android:name=\"([^\"]+)\"")
-        val sources = files("kt").filter { !it.path.contains("/src/test/") && !it.path.contains("/src/androidTest/") }
+        val sources = files("kt").filter { !it.unixPath.contains("/src/test/") && !it.unixPath.contains("/src/androidTest/") }
         val problems = mutableListOf<String>()
         for (m in manifests) {
-            val module = m.path.substringBefore("/src/")
+            val module = m.unixPath.substringBefore("/src/")
             val gradle = File(module, "build.gradle.kts").takeIf { it.isFile } ?: continue
             val ns = Regex("namespace\\s*=\\s*\"([^\"]+)\"").find(gradle.readText())?.groupValues?.get(1) ?: continue
             for (match in tag.findAll(m.readText())) {

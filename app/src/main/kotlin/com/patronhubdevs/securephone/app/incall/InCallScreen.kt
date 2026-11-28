@@ -16,7 +16,7 @@ import androidx.compose.material.icons.automirrored.filled.VolumeUp
 import androidx.compose.material.icons.filled.Bluetooth
 import androidx.compose.material.icons.filled.Call
 import androidx.compose.material.icons.filled.CallEnd
-import androidx.compose.material.icons.filled.CallMerge
+import androidx.compose.material.icons.automirrored.filled.CallMerge
 import androidx.compose.material.icons.filled.Dialpad
 import androidx.compose.material.icons.filled.Headset
 import androidx.compose.material.icons.filled.Mic
@@ -154,7 +154,7 @@ private fun Active(c: CallUiModel, others: List<CallUiModel>, audio: AudioUi, co
                 }
             }
             Row(Modifier.fillMaxWidth().padding(top = Spacing.m), horizontalArrangement = Arrangement.SpaceEvenly) {
-                if (c.canMerge) Toggle(Icons.Default.CallMerge, "Merge", false) { controller.merge(c.id) }
+                if (c.canMerge) Toggle(Icons.AutoMirrored.Filled.CallMerge, "Merge", false) { controller.merge(c.id) }
                 if (c.canSwap || others.isNotEmpty()) Toggle(Icons.Default.SwapCalls, "Swap", false) { controller.swap(c.id) }
             }
             Row(Modifier.padding(top = Spacing.l), horizontalArrangement = Arrangement.spacedBy(Spacing.s)) {

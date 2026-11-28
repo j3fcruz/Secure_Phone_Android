@@ -69,3 +69,7 @@ Debug builds now include an on-device crash reporter: after a crash a "Secure Ph
 
 ## Update
 Startup confirmed working on the owner's Xiaomi device after the manifest class-name fix. The debug-only "crash log" launcher icon was removed; the crash screen still opens automatically after a crash in debug builds, and release builds contain none of it.
+
+## About screen (v1.1 standard) — status
+Written, NOT yet compiled or tested. To verify: `./gradlew test lint assembleDebug`, then `./gradlew :feature:settings:connectedDebugAndroidTest` on a device/emulator (AboutScreenTest).
+Manual checks still needed: link opens default browser, airplane-mode display, light/dark appearance, TalkBack reading of rows.

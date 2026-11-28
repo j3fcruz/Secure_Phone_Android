@@ -57,6 +57,7 @@ import com.patronhubdevs.securephone.feature.contacts.ContactsScreen
 import com.patronhubdevs.securephone.feature.dialer.DialerScreen
 import com.patronhubdevs.securephone.feature.favorites.FavoritesScreen
 import com.patronhubdevs.securephone.feature.privacy.PrivacyScreen
+import com.patronhubdevs.securephone.BuildConfig
 import com.patronhubdevs.securephone.feature.settings.SettingsScreen
 
 private object Route {
@@ -133,7 +134,7 @@ private fun MainScaffold(settings: AppSettings, prefill: String?, onPrefillConsu
             composable(Route.MORE) { MoreScreen(onNavigate = { nav.navigate(it) }) }
             composable(Route.BLOCKING) { BlockingScreen() }
             composable(Route.PRIVACY) { PrivacyScreen() }
-            composable(Route.SETTINGS) { SettingsScreen() }
+            composable(Route.SETTINGS) { SettingsScreen(buildType = BuildConfig.BUILD_TYPE) }
             composable(Route.CONTACT, arguments = listOf(navArgument("key") { type = NavType.StringType })) { ContactDetailScreen(onBack = { nav.popBackStack() }) }
         }
     }

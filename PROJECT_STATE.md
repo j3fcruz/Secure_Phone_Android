@@ -22,3 +22,12 @@ Cause identified by audit: manifest component names pointed at non-existent clas
 
 ## Update
 Startup confirmed working on the owner's Xiaomi device after the manifest class-name fix. The debug-only "crash log" launcher icon was removed; the crash screen still opens automatically after a crash in debug builds, and release builds contain none of it.
+
+## Update (PatronHubDevs About standard v1.1)
+Settings → About implemented (`feature/settings`: AboutModel, AboutInfoProvider, AboutScreen; wired from SettingsScreen, build type passed from `BuildConfig.BUILD_TYPE` in AppRoot).
+Values come from PackageManager/Build at runtime; changelog is keyed by exact versionName (`AboutVersionMappingTest` fails the build if a version bump lacks an entry).
+Omitted on purpose: LibVLC/Technology section (app uses neither), Official Product Website (none assigned/verified; set `ProductIdentity.WEBSITE_URL` when PatronHubDevs assigns one).
+Not yet run: unit tests, instrumented tests, build. See BUILD_STATUS.md.
+
+## Update (zip versioning)
+Delivered zips are now versioned; see docs/VERSIONING.md. Current: 1.0.1 (build 2).

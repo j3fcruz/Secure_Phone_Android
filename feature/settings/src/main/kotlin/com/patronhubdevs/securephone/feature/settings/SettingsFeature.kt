@@ -2,6 +2,7 @@ package com.patronhubdevs.securephone.feature.settings
 
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
@@ -23,6 +24,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
@@ -43,7 +45,13 @@ import javax.inject.Inject
 class SettingsViewModel @Inject constructor(val settings: AppSettings) : ViewModel()
 
 @Composable
-fun SettingsScreen(vm: SettingsViewModel = hiltViewModel()) {
+fun SettingsScreen(buildType: String, vm: SettingsViewModel = hiltViewModel()) {
+    var showAbout by rememberSaveable { mutableStateOf(false) }
+    if (showAbout) AboutScreen(buildType) { showAbout = false } else SettingsMain(vm) { showAbout = true }
+}
+
+@Composable
+private fun SettingsMain(vm: SettingsViewModel, onOpenAbout: () -> Unit) {
     val ui = vm.settings.ui.collectAsStateWithLifecycle().value
     val ctx = LocalContext.current
     val role = remember { DefaultDialerRole(ctx) }
@@ -84,6 +92,8 @@ fun SettingsScreen(vm: SettingsViewModel = hiltViewModel()) {
             trailingContent = { if (simPref.isNotEmpty()) TextButton({ vm.settings.preferredSim = ""; simPref = "" }) { Text("Always ask") } })
 
         SectionHeader("About")
+        ListItem(headlineContent = { Text("About Secure Phone") }, supportingContent = { Text("Version, build, publisher and release notes") },
+            modifier = Modifier.clickable(onClickLabel = "Open About", role = Role.Button) { onOpenAbout() })
         Text("PatronHubDevs Secure Phone by PatronHubDevs IT Services.\nOffline by design: no network permission, no accounts, no analytics, no ads. Your data stays on this device.",
             Modifier.padding(horizontal = Spacing.m), style = MaterialTheme.typography.bodyMedium)
     }

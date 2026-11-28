@@ -1,13 +1,18 @@
 package com.patronhubdevs.securephone.core.telecom
 
+import android.Manifest
+import android.annotation.SuppressLint
 import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.app.PendingIntent
 import android.content.Context
 import android.content.Intent
+import android.content.pm.PackageManager
+import android.os.Build
 import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
 import androidx.core.app.Person
+import androidx.core.content.ContextCompat
 import com.patronhubdevs.securephone.core.common.call.CallState
 import dagger.hilt.android.qualifiers.ApplicationContext
 import javax.inject.Inject
@@ -50,7 +55,17 @@ class CallNotifier @Inject constructor(@ApplicationContext private val context: 
 
     fun cancelAll() = nm.cancel(ID)
 
-    private fun post(n: android.app.Notification) { try { nm.notify(ID, n) } catch (e: SecurityException) { /* POST_NOTIFICATIONS denied */ } }
+    /**
+     * POST_NOTIFICATIONS is declared in :app's manifest (runtime permission on API 33+), which lint cannot see when it
+     * analyses this module alone. We check it explicitly; if denied we skip posting (the system call UI still works).
+     */
+    @SuppressLint("MissingPermission")
+    private fun post(n: android.app.Notification) {
+        val granted = Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU ||
+            ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS) == PackageManager.PERMISSION_GRANTED
+        if (!granted) return
+        try { nm.notify(ID, n) } catch (e: SecurityException) { /* permission revoked between check and notify */ }
+    }
 
     private fun openUi(): PendingIntent =
         PendingIntent.getActivity(context, 0, CallUiIntents.showInCall(context), PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)

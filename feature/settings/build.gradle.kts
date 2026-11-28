@@ -11,6 +11,7 @@ dependencies {
     api(project(":core:database"))
     api(project(":core:security"))
     implementation(libs.androidx.core.ktx)
+    testImplementation(libs.junit)
     implementation(libs.androidx.fragment)
     implementation(libs.kotlinx.coroutines.android)
     implementation(libs.hilt.android)
